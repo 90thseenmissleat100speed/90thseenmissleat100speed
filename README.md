@@ -7,7 +7,7 @@
 
 
 
-  white board https://r9.whiteboardfox.com/96776321-1555-6262
+  white board https://r9.whiteboardfox.com/96776321-1555-6262 expires soon sadly
 
 
 wip
