@@ -13,7 +13,6 @@
 wip
 
 
-https://readoku.straw.page/ straw for ren because see
 
 
 
