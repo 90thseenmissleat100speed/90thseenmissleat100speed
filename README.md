@@ -1,3 +1,4 @@
+
 <p align="center">
 
 
@@ -33,8 +34,8 @@ i bought those
 
 
 
-
-
+<img width="484" height="374" alt="Screenshot 2026-12-05 225416" src="https://github.com/user-attachments/assets/5a645c04-db6f-4d50-a12c-0260bc433313" />
+skin christmas
 
 
 
