@@ -8,7 +8,7 @@
 
 
 
-  white board https://r9.whiteboardfox.com/96776321-1555-6262 expires soon sadly
+ https://lagged.com/en/g/super-santa-kicker kick santa on here i put this here because i hate crhistmas.
 
 
 wip
